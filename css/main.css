@@ -1,0 +1,58 @@
+.img:hover {
+    width: 300px;
+    height: 300px;
+    left: 500px;
+    transform: rotate(180deg);
+    transform: translateY(500px);
+    transition: all 2s ease-in-out;
+    border-radius: 50%;
+    position: relative;
+
+
+    transform: rotate(180deg);
+    /* transform: scale(-2); */
+    /* transform: skew(-20deg); */
+    transform: translateY (500px);
+    transition: all 2s ease-in-out;
+    border-radius: 50%;
+    position: relative;
+    z-index: 70;
+}
+
+
+
+.box {
+    width: 200px;
+    height: 200px;
+    
+    position: relative;
+    left: 100px;
+    /* top: 0; */
+    /* left: 100px; */
+    z-index: 60;
+
+    /* top: 1px; */
+    /* right: 0;
+bottom: 0; */
+    /* top: 1;
+left: 0; */
+}
+
+.box:hover {
+    /* transform: rotate(180deg);
+    /* transform: scale(-2); */
+    /* transform: skew(-20deg); */
+    /* transform: translateY (500px);
+    transition: all 2s ease-in-out;
+    border-radius: 50%;
+    position: relative;
+    z-index: 70; */ 
+}
+
+h1 {
+/* position: static; */
+position: relative;
+top:10px;
+/* top: 200px; */
+/* bottom: 60px; */
+/* right: 200px; */}
